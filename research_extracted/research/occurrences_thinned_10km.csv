@@ -1,0 +1,74 @@
+species,source,collection_id,state,location,latitude,longitude,altitude_m
+Hippophae rhamnoides,Field,HRL1-HRL3,Union Territory of Ladakh,Upshi,33.81667,77.81667,3224
+Hippophae rhamnoides,Field,HRL4-HRL6,,Satkana,34.0,77.68333,3298
+Hippophae rhamnoides,Field,HRL7-HRL9,,Thiksey,34.05,77.65,3272
+Hippophae rhamnoides,Field,HRL10-HRL13,,Shey,34.1,77.58333,3240
+Hippophae rhamnoides,Field,HRL14-HRL16,,DIHAR (DRDO),34.13333,77.56667,3331
+Hippophae rhamnoides,Field,HRL17-HRL19,,Khalsar,34.48333,77.7,3226
+Hippophae rhamnoides,Field,HRL20-HRL23,,Hunder,34.53333,77.55,3150
+Hippophae rhamnoides,Field,HRL24-HRL26,,Diskit,35.0,78.08333,3142
+Hippophae rhamnoides,Field,HRL30-HRL33,,Shynok,34.55,77.81667,3045
+Hippophae rhamnoides,Field,HRL34-HRL36,,Nimmo,34.71667,78.22265,3140
+Hippophae rhamnoides,Field,HRL37-HRL39,,Basgo,34.21667,77.26667,3252
+Hippophae rhamnoides,Field,HRL40-HRL43,,Nurla,34.3,76.96667,3018
+Hippophae rhamnoides,Field,HRL44-HRL46,,Lamayuru,34.26667,76.76667,3490
+Hippophae rhamnoides,Field,HRL47-HRL49,,Hiniskot,34.26667,76.63333,3622
+Hippophae rhamnoides,Field,HRL50-HRL53,,Bodh Kharbu,34.35,34.3,3441
+Hippophae rhamnoides,Field,HRL54-HRL56,,Mulbek,34.36667,76.38333,3338
+Hippophae rhamnoides,Field,HRL57-HRL59,,Pashkum,34.36667,76.46667,3068
+Hippophae rhamnoides,Field,HRLS60-HRLS63,Himachal Pradesh,Sissu,32.46667,77.11667,3008
+Hippophae rhamnoides,Field,HRLS64-HRLS66,,Raling,34.35,76.2,3130
+Hippophae rhamnoides,Field,HRLS67-HRLS69,,Thorang,34.25,76.01667,3189
+Hippophae rhamnoides,Field,HRLS74-HRLS76,,Dalang,34.48333,76.2,3289
+Hippophae rhamnoides,Field,HRLS80-HRLS83,,Kirting,34.48333,76.11667,2890
+Hippophae rhamnoides,Field,HRLS84-HRLS86,,Shansha,32.6,76.81667,2999
+Hippophae rhamnoides,Field,HRLS90-HRLS91,,Thirot,32.65,77.01667,3120
+Hippophae rhamnoides,Field,HRLS97-HRLS99,,Hinsa,32.7,76.86667,2744
+Hippophae rhamnoides,Field,HRLS101-HRLS103,,Moorang,32.38333,77.76667,3591
+Hippophae rhamnoides,Field,HRLS104-HRLS105,,Rangrik,32.51667,78.38333,3754
+Hippophae salicifolia,Field,HSY1-HSY6,Uttarakhand,Hanuman Chatti,32.01667,78.0,2400
+Hippophae salicifolia,Field,HSY 13- HSY 18,,Phool Chatti,30.86667,78.4,2623
+Hippophae salicifolia,Field,HSY 19- HSY 22,,Janki Chatti,30.97,78.71667,2650
+Hippophae salicifolia,Field,HSG 31- HSG 34,,Harsil,31.03333,78.41667,2620
+Hippophae salicifolia,Field,HSG 35- HSG 40,,Jaspur,30.93333,78.7,3300
+Hippophae salicifolia,Field,HSG 43- HSG 50,,Kopang,31.03333,78.68333,2400
+Hippophae salicifolia,Field,HSG 51- HSG 60,,Maneri,30.88333,78.68333,2648
+Hippophae salicifolia,Field,HSB 65- HSB 70,,Govind Ghat,30.88333,78.71667,2888
+Hippophae salicifolia,Field,HSB 85- HSB 91,,Mana,26.5,79.81667,3200
+Hippophae salicifolia,Field,HSM 92- HSM 100,,Munsyari,30.11667,80.38333,2700
+Hippophae salicifolia,Field,HSAP1-HSAP16,Arunachal Pradesh,Zemithang,27.7,91.72,2438
+Hippophae rhamnoides,GBIF,6480671126,Jammu and Kashmir,,34.730402,77.564391,
+Hippophae rhamnoides,GBIF,6479173997,Jammu and Kashmir,,34.131787,77.465472,
+Hippophae rhamnoides,GBIF,6334970802,Jammu and Kashmir,,34.321728,77.072219,
+Hippophae rhamnoides,GBIF,6162904687,Jammu and Kashmir,,33.862822,77.688278,
+Hippophae rhamnoides,GBIF,6130479060,Jammu and Kashmir,,34.30556,75.97083,
+Hippophae rhamnoides,GBIF,6130107134,Jammu and Kashmir,,33.857833,77.47945,
+Hippophae rhamnoides,GBIF,6130065346,Jammu and Kashmir,,34.571508,77.501573,
+Hippophae rhamnoides,GBIF,5897777392,Uttarakhand,,31.125144,78.373028,
+Hippophae rhamnoides,GBIF,5892427093,Uttarakhand,,31.14697,78.411154,
+Hippophae rhamnoides,GBIF,5828856862,Jammu and Kashmir,,34.544277,77.639963,
+Hippophae rhamnoides,GBIF,5007555046,Uttarakhand,,30.217313,80.272467,
+Hippophae rhamnoides,GBIF,4974084136,Uttarakhand,,30.078622,80.237183,
+Hippophae rhamnoides,GBIF,4908042556,Uttarakhand,,30.636175,79.825997,
+Hippophae rhamnoides,GBIF,4901960723,Jammu and Kashmir,,34.63539,76.430673,
+Hippophae rhamnoides,GBIF,4607371394,Jammu and Kashmir,,33.6536,78.012,
+Hippophae rhamnoides,GBIF,4607318738,Jammu and Kashmir,,34.306,76.3345,
+Hippophae rhamnoides,GBIF,4607051144,Jammu and Kashmir,,34.778,77.5374,
+Hippophae rhamnoides,GBIF,4606702864,Himachal Pradesh,,32.322,77.9436,
+Hippophae rhamnoides,GBIF,4606654281,Himachal Pradesh,,32.0935,78.3694,
+Hippophae rhamnoides,GBIF,4606600227,Himachal Pradesh,,32.6394,77.1873,
+Hippophae rhamnoides,GBIF,4596796629,Himachal Pradesh,,32.673351,77.211578,
+Hippophae salicifolia,GBIF,4430440764,Uttarakhand,,30.078928,80.23439,
+Hippophae salicifolia,GBIF,3988607971,Sikkim,,27.760888,88.539343,
+Hippophae salicifolia,GBIF,3466327488,Sikkim,,27.677246,88.740566,
+Hippophae rhamnoides,GBIF,3351089426,,,34.19,77.34,
+Hippophae rhamnoides,GBIF,3350997818,,,34.61,77.62,
+Hippophae rhamnoides,GBIF,3350962574,,,34.45,77.73,
+Hippophae salicifolia,GBIF,1697860398,,,30.616667,79.566667,
+Hippophae salicifolia,GBIF,685750705,Uttarakhand,"Hanuman Chatti, Garhwal",30.930308,78.40054,
+Hippophae rhamnoides,GBIF,615333795,,Sabu village; Leh/State of Jammu and Kashmīr,34.13,77.65,3700.0
+Hippophae rhamnoides,GBIF,615333778,,"Markha Valley, between Skio and Chaluk; Zanskar/State of Jammu and Kashmīr",33.91,77.38,3600.0
+Hippophae rhamnoides,GBIF,615333777,,"Markha Valley, between Omlung and Hankar villages; Zanskar/State of Jammu and Kashmīr",33.83,77.52,4100.0
+Hippophae rhamnoides,GBIF,615333729,,"Indus valley 1 km NWW of Achinatang; Leh, Indus Vy: Domkhar - Dha/State of Jammu and Kashmīr",34.51,76.63,2850.0
+Hippophae rhamnoides,GBIF,615333720,,"Skurbuchan; Leh, Indus Vy: Domkhar - Dha/State of Jammu and Kashmīr",34.48,76.67,2920.0
+Hippophae rhamnoides,GBIF,615333719,,"Domkhar Yogma ; Leh, Indus Vy: Domkhar - Dha/State of Jammu and Kashmīr",34.42,76.81,3400.0

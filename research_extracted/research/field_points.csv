@@ -1,0 +1,63 @@
+population,species,lat,lon,collection_id,location
+Ladakh,Hippophae rhamnoides,33.81667,77.81667,HRL1-HRL3,Upshi
+Ladakh,Hippophae rhamnoides,34.0,77.68333,HRL4-HRL6,Satkana
+Ladakh,Hippophae rhamnoides,34.05,77.65,HRL7-HRL9,Thiksey
+Ladakh,Hippophae rhamnoides,34.1,77.58333,HRL10-HRL13,Shey
+Ladakh,Hippophae rhamnoides,34.13333,77.56667,HRL14-HRL16,DIHAR (DRDO)
+Ladakh,Hippophae rhamnoides,34.48333,77.7,HRL17-HRL19,Khalsar
+Ladakh,Hippophae rhamnoides,34.53333,77.55,HRL20-HRL23,Hunder
+Ladakh,Hippophae rhamnoides,35.0,78.08333,HRL24-HRL26,Diskit
+Ladakh,Hippophae rhamnoides,34.53333,77.55,HRL27-HRL29,Agaam
+Ladakh,Hippophae rhamnoides,34.55,77.81667,HRL30-HRL33,Shynok
+Ladakh,Hippophae rhamnoides,34.71667,78.22265,HRL34-HRL36,Nimmo
+Ladakh,Hippophae rhamnoides,34.21667,77.26667,HRL37-HRL39,Basgo
+Ladakh,Hippophae rhamnoides,34.3,76.96667,HRL40-HRL43,Nurla
+Ladakh,Hippophae rhamnoides,34.26667,76.76667,HRL44-HRL46,Lamayuru
+Ladakh,Hippophae rhamnoides,34.26667,76.63333,HRL47-HRL49,Hiniskot
+Ladakh,Hippophae rhamnoides,34.35,34.3,HRL50-HRL53,Bodh Kharbu
+Ladakh,Hippophae rhamnoides,34.36667,76.38333,HRL54-HRL56,Mulbek
+Ladakh,Hippophae rhamnoides,34.36667,76.46667,HRL57-HRL59,Pashkum
+Lahaul,Hippophae rhamnoides,32.46667,77.11667,HRLS60-HRLS63,Sissu
+Lahaul,Hippophae rhamnoides,34.35,76.2,HRLS64-HRLS66,Raling
+Lahaul,Hippophae rhamnoides,34.25,76.01667,HRLS67-HRLS69,Thorang
+Lahaul,Hippophae rhamnoides,34.35,76.2,HRLS70-HRLS73,Lote
+Lahaul,Hippophae rhamnoides,34.48333,76.2,HRLS74-HRLS76,Dalang
+Lahaul,Hippophae rhamnoides,34.35,76.2,HRLS77-HRLS79,Mooling
+Lahaul,Hippophae rhamnoides,34.48333,76.11667,HRLS80-HRLS83,Kirting
+Lahaul,Hippophae rhamnoides,32.6,76.81667,HRLS84-HRLS86,Shansha
+Lahaul,Hippophae rhamnoides,32.6,76.81667,HRLS87-HRLS89,Mooring
+Lahaul,Hippophae rhamnoides,32.65,77.01667,HRLS90-HRLS91,Thirot
+Lahaul,Hippophae rhamnoides,32.6,76.81667,HRLS92—HRLS93,Kukumseri
+Lahaul,Hippophae rhamnoides,32.6,76.81667,HRLS94-HRLS96,Udaipur
+Lahaul,Hippophae rhamnoides,32.7,76.86667,HRLS97-HRLS99,Hinsa
+Lahaul,Hippophae rhamnoides,32.6,76.81667,HRLS100,Triloknath
+Spiti,Hippophae rhamnoides,32.38333,77.76667,HRLS101-HRLS103,Moorang
+Spiti,Hippophae rhamnoides,32.51667,78.38333,HRLS104-HRLS105,Rangrik
+Spiti,Hippophae rhamnoides,32.51667,78.38333,HRLS106,Shego
+Spiti,Hippophae rhamnoides,32.51667,78.38333,HRLS107,Sumling
+Spiti,Hippophae rhamnoides,32.51667,78.38333,HRLS108,Lingti
+Spiti,Hippophae rhamnoides,32.51667,78.38333,HRLS109,Kaza
+Spiti,Hippophae rhamnoides,32.51667,78.38333,HRLS110,Dhankar
+Spiti,Hippophae rhamnoides,32.51667,78.38333,HRSL111,Poh
+Spiti,Hippophae rhamnoides,32.51667,78.38333,HRLS112,Tabo
+Spiti,Hippophae rhamnoides,32.51667,78.38333,HRL113-HRL114,Lari
+Spiti,Hippophae rhamnoides,32.51667,78.38333,HRLS116-HRLS117,Hurling
+Spiti,Hippophae rhamnoides,32.51667,78.38333,HRLS118,Nako
+Spiti,Hippophae rhamnoides,32.51667,78.38333,HRLS119-HRLS120,Chango
+Uttarakhand,Hippophae salicifolia,32.01667,78.0,HSY1-HSY6,Hanuman Chatti
+Uttarakhand,Hippophae salicifolia,30.86667,78.4,HSY 13- HSY 18,Phool Chatti
+Uttarakhand,Hippophae salicifolia,30.97,78.71667,HSY 19- HSY 22,Janki Chatti
+Uttarakhand,Hippophae salicifolia,30.97,78.71667,HSY 23- HSY 26,Kharsali
+Uttarakhand,Hippophae salicifolia,30.88333,78.41667,HSG27- HSG30,Dharali
+Uttarakhand,Hippophae salicifolia,31.03333,78.41667,HSG 31- HSG 34,Harsil
+Uttarakhand,Hippophae salicifolia,30.93333,78.7,HSG 35- HSG 40,Jaspur
+Uttarakhand,Hippophae salicifolia,30.93333,78.7,HSG 41- HSG 42,Sukhi
+Uttarakhand,Hippophae salicifolia,31.03333,78.68333,HSG 43- HSG 50,Kopang
+Uttarakhand,Hippophae salicifolia,30.88333,78.68333,HSG 51- HSG 60,Maneri
+Uttarakhand,Hippophae salicifolia,30.88333,78.68333,HSB61- HSB 64,Hanuman Chatti
+Uttarakhand,Hippophae salicifolia,30.88333,78.71667,HSB 65- HSB 70,Govind Ghat
+Uttarakhand,Hippophae salicifolia,30.88333,78.68333,HSB 71- HSB 78,Lambagad
+Uttarakhand,Hippophae salicifolia,30.88333,78.68333,HSB 79- HSB 84,Loharing-Pala
+Uttarakhand,Hippophae salicifolia,26.5,79.81667,HSB 85- HSB 91,Mana
+Uttarakhand,Hippophae salicifolia,30.11667,80.38333,HSM 92- HSM 100,Munsyari
+Arunachal Pradesh,Hippophae salicifolia,27.7,91.72,HSAP1-HSAP16,Zemithang

@@ -1,0 +1,8 @@
+*.tif
+*.tiff
+*.zip
+__pycache__/
+*.py[cod]
+.Rhistory
+.RData
+.Rproj.user/

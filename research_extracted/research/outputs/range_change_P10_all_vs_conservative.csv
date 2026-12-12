@@ -1,0 +1,5 @@
+"scenario","version","gain_km2","loss_km2","stable_km2","net_change_pct"
+"ssp245","all cells",10758,769,14567,65.1
+"ssp245","conservative",7788,769,14567,45.8
+"ssp585","all cells",14230,751,14585,87.9
+"ssp585","conservative",8794,751,14585,52.4

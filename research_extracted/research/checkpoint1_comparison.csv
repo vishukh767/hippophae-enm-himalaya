@@ -1,0 +1,4 @@
+"Validation_Scheme","MaxEnt_MaxNet_AUC","RandomForest_AUC"
+"Random 5-Fold (Python Baseline)",0.918,0.94
+"Random 5-Fold (R Replication)",0.908,0.947
+"Spatial 4-Block CV (R blockCV)",0.713,0.772
